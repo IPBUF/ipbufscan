@@ -1,0 +1,9 @@
+ipbufscan.opensdf
+ipbufscan.suo
+tmp/Debug
+tmp/Release
+ipbufscan.sdf
+ipbufscan.vcxproj.user
+tmp
+ipch
+
